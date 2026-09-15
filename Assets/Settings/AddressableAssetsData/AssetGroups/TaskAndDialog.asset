@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TaskAndDialog
+  m_EditorClassIdentifier: 
+  m_GroupName: TaskAndDialog
+  m_Data:
+    m_SerializedData: []
+  m_GUID: b9f48762318de71499701af2c3be1ac0
+  m_SerializeEntries:
+  - m_GUID: 47753eb17647ad745b68f04852432db8
+    m_Address: Task_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b425aaff566c1ae44a0d7683ca88b06c
+    m_Address: Task_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55aa66a501c93f14e8d84f1cac11d747
+    m_Address: Task_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27fd4aaab672e714b8456a7eaebfde80
+    m_Address: Task_4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63d5c04b6518a7a4f8a2b0b1ac8bc938
+    m_Address: Task_5
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 145ad17993930754aa03e2dc47220faa
+    m_Address: Task_6
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ffa87be7ad743245a4cc9a5046f5e61
+    m_Address: Crafter0
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e369d54f9ca650e4b8c054d5b9dcf53f
+    m_Address: Dialog1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0fa53c59beba184aa4a1e6e72e1e567
+    m_Address: Dialog2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57bdffcad4897aa45a2a7bd5c8b8d69f
+    m_Address: Dialog3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b62a9deb9c54c544bae8c94818c9fdb
+    m_Address: Merchant0
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: f4bd083a73a9f6f45b640b0f4feb3c7d, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 1947128ec5333a44599f91fcd3557156, type: 2}
+    - {fileID: 11400000, guid: 8f2dead2e3e6af543ad09bb383e17372, type: 2}

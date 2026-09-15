@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f690682daa2a7814da39d25feb97dbc2, type: 3}
+  m_Name: Attack2
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 8300000, guid: 61c3d9a58dbe4ef44a609e1665ecacff, type: 3}
+    - {fileID: 1669787179767889247, guid: b6f5524eb4f6c68458eb5cf9b080ef1e, type: 3}
+    - {fileID: 8300000, guid: c251282e0fbb34647b83983f7cb8fe0b, type: 3}
+    - {fileID: 6216648202787088305, guid: caa79a8332dda5e47bacc11045ff8e02, type: 3}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: releaseEffect
+      Entry: 6
+      Data: 
+    - Name: startHitEffect
+      Entry: 7
+      Data: 0|SkillEffect, Common
+    - Name: audio
+      Entry: 10
+      Data: 0
+    - Name: prefab
+      Entry: 10
+      Data: 1
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0.824
+    - Name: 
+      Entry: 4
+      Data: -0.015
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: rotation
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: -2.28
+    - Name: 
+      Entry: 4
+      Data: -4.429
+    - Name: 
+      Entry: 4
+      Data: -4.283
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: scale
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0.5
+    - Name: 
+      Entry: 4
+      Data: 0.5
+    - Name: 
+      Entry: 4
+      Data: 0.5
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: hitEffect
+      Entry: 7
+      Data: 1|SkillEffect, Common
+    - Name: audio
+      Entry: 10
+      Data: 2
+    - Name: prefab
+      Entry: 10
+      Data: 3
+    - Name: offset
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: rotation
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 4
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: scale
+      Entry: 7
+      Data: UnityEngine.Vector3, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  animationName: Attack2
+  attackValueMultiple: 1
+  rotateNormalizedTime: 0.2
+  endNormalizedTime: 0.9
+  switchNormalizedTime: 0.7
+  repelDistance: 0.5
+  repelTime: 0.2

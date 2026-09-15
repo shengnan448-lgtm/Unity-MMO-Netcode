@@ -1,0 +1,530 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50c1c2a7bb5fe5d4a8f713fdbe6e0aeb, type: 3}
+  m_Name: ServerConfig
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 889670388716000934, guid: 0374d8d8f2bd2a94a8213900d125ee2b, type: 3}
+    - {fileID: 5634535036106103788, guid: 0ff4665a226e746419ce77aec4be464a, type: 3}
+    - {fileID: 6449010379009719923, guid: 46e3a0300ded8664d9512d0eeb9f0d8e, type: 3}
+    - {fileID: 1412249403912564059, guid: 3f5917655f3a640429c9c907dc649677, type: 3}
+    - {fileID: 8629804870599667029, guid: 52b52a5c8d2992b4797e2cdfa3debc8d, type: 3}
+    - {fileID: 2760516378505954477, guid: 790c2cf2cc296ff4e80a67c679da6a9c, type: 3}
+    - {fileID: 672918129550130779, guid: 91765a5f3ff285b418c630310944b0e7, type: 3}
+    - {fileID: 6553853585322614142, guid: 97c0e0b4dd58f1542bd387cb8fb5ad83, type: 3}
+    - {fileID: 6739035891884687899, guid: 1602aef488dbf0d47a76c1513af00450, type: 3}
+    - {fileID: 2135112362769251317, guid: 837ea5c7163f18d4ba698ce4c808231a, type: 3}
+    - {fileID: 3777783239231947834, guid: 7be59b783fa1d8f4ba6fcf136c85eeb9, type: 3}
+    - {fileID: 7956883110382148082, guid: cbfc3202cafa2244bba74d16a8683ab1, type: 3}
+    - {fileID: 5988315610045051029, guid: 70da1e5bd8e45e04a9df75f5a1c60de4, type: 3}
+    - {fileID: 3100616053204520381, guid: b8e1a34e877adac408c2c0c3588783f4, type: 3}
+    - {fileID: 4718378588900597687, guid: 23a196ce5341efc49ace648c1d5cb033, type: 3}
+    - {fileID: 3571107781110382676, guid: 8fab1e13ddf3b4340b53623fdab19fd5, type: 3}
+    - {fileID: 11400000, guid: 74512c0f7bf191e48863292e161bdb95, type: 2}
+    - {fileID: 11400000, guid: c189b756a99f78f438c3b65c9eb45cff, type: 2}
+    - {fileID: 11400000, guid: fd9082c54b3e3134092eadb4c07794c6, type: 2}
+    - {fileID: 11400000, guid: d3a2b882117cfe0478b51f953fa129f5, type: 2}
+    - {fileID: 11400000, guid: 51230796557db1e4cbc0b6db7f6788c9, type: 2}
+    - {fileID: 11400000, guid: b75356915ba6b0643973ccbc24c64edb, type: 2}
+    - {fileID: 11400000, guid: 295645172bc3bc94fb62f1ed696f1d47, type: 2}
+    - {fileID: 11400000, guid: 0fa5d0638b526d4469d6eeb82a45d460, type: 2}
+    - {fileID: 11400000, guid: c0e9e22f402a47e40bdd7a9278770b6b, type: 2}
+    - {fileID: 11400000, guid: 48390f12b50cc5849a1cf11721150431, type: 2}
+    - {fileID: 11400000, guid: de54295e7bb5c254f81e8f2e6e519f67, type: 2}
+    - {fileID: 11400000, guid: 47753eb17647ad745b68f04852432db8, type: 2}
+    - {fileID: 11400000, guid: b425aaff566c1ae44a0d7683ca88b06c, type: 2}
+    - {fileID: 11400000, guid: 55aa66a501c93f14e8d84f1cac11d747, type: 2}
+    - {fileID: 11400000, guid: 27fd4aaab672e714b8456a7eaebfde80, type: 2}
+    - {fileID: 11400000, guid: 63d5c04b6518a7a4f8a2b0b1ac8bc938, type: 2}
+    - {fileID: 11400000, guid: 145ad17993930754aa03e2dc47220faa, type: 2}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: terrainDic
+      Entry: 7
+      Data: 0|System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[UnityEngine.GameObject,
+        UnityEngine.CoreModule]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 1|System.Collections.Generic.GenericEqualityComparer`1[[System.String,
+        mscorlib]], mscorlib
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 16
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 18_18
+    - Name: $v
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 18_19
+    - Name: $v
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 18_20
+    - Name: $v
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 18_21
+    - Name: $v
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 19_18
+    - Name: $v
+      Entry: 10
+      Data: 4
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 19_19
+    - Name: $v
+      Entry: 10
+      Data: 5
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 19_20
+    - Name: $v
+      Entry: 10
+      Data: 6
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 19_21
+    - Name: $v
+      Entry: 10
+      Data: 7
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 20_18
+    - Name: $v
+      Entry: 10
+      Data: 8
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 20_19
+    - Name: $v
+      Entry: 10
+      Data: 9
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 20_20
+    - Name: $v
+      Entry: 10
+      Data: 10
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 20_21
+    - Name: $v
+      Entry: 10
+      Data: 11
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 21_18
+    - Name: $v
+      Entry: 10
+      Data: 12
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 21_19
+    - Name: $v
+      Entry: 10
+      Data: 13
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 21_20
+    - Name: $v
+      Entry: 10
+      Data: 14
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: 21_21
+    - Name: $v
+      Entry: 10
+      Data: 15
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: itemConfigDic
+      Entry: 7
+      Data: 2|System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[ItemConfigBase,
+        Common]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 3|System.Collections.Generic.GenericEqualityComparer`1[[System.String,
+        mscorlib]], mscorlib
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 11
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Weapon_0
+    - Name: $v
+      Entry: 10
+      Data: 16
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Weapon_1
+    - Name: $v
+      Entry: 10
+      Data: 17
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Consumable_0
+    - Name: $v
+      Entry: 10
+      Data: 18
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Consumable_1
+    - Name: $v
+      Entry: 10
+      Data: 19
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Consumable_2
+    - Name: $v
+      Entry: 10
+      Data: 20
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Consumable_3
+    - Name: $v
+      Entry: 10
+      Data: 21
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Consumable_4
+    - Name: $v
+      Entry: 10
+      Data: 22
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Material_0
+    - Name: $v
+      Entry: 10
+      Data: 23
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Material_1
+    - Name: $v
+      Entry: 10
+      Data: 24
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Material_2
+    - Name: $v
+      Entry: 10
+      Data: 25
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Material_3
+    - Name: $v
+      Entry: 10
+      Data: 26
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: taskConfigDic
+      Entry: 7
+      Data: 4|System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[TaskConfig,
+        Common]], mscorlib
+    - Name: comparer
+      Entry: 7
+      Data: 5|System.Collections.Generic.GenericEqualityComparer`1[[System.String,
+        mscorlib]], mscorlib
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 12
+      Data: 6
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Task_1
+    - Name: $v
+      Entry: 10
+      Data: 27
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Task_2
+    - Name: $v
+      Entry: 10
+      Data: 28
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Task_3
+    - Name: $v
+      Entry: 10
+      Data: 29
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Task_4
+    - Name: $v
+      Entry: 10
+      Data: 30
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Task_5
+    - Name: $v
+      Entry: 10
+      Data: 31
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 
+    - Name: $k
+      Entry: 1
+      Data: Task_6
+    - Name: $v
+      Entry: 10
+      Data: 32
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  NetworkManagerPrefab: {fileID: 5290393894006758325, guid: a6833f26f279aca47b6bbd688b940391, type: 3}
+  ServerOnGameScenePrefab: {fileID: 4355909828107401422, guid: f1c0d12329b2dbc49bfef5469f4c4e6d, type: 3}
+  playerPrefab: {fileID: 7930622332641453429, guid: 30b35451e1d89b2489a530a5e8c3fa87, type: 3}
+  playerDefaultPostion: {x: 138.26, y: 54, z: 117.76}
+  playerDefaultCointCount: 1000
+  rootMotionMoveSpeedMultiply: 1
+  playerAriMoveSpeed: 3
+  playerGravity: -5.5
+  playerRotateSpeed: 1000
+  playerJumpHeightMultiply: 3
+  playerMaxHp: 100
+  playerBeHitTime: 0.5
+  playerDieTime: 0
+  playerRespawnHp: 0
+  terrainFolderPath: Assets/EnvRes/Terrains
+  weaponConfigFolderPath: Assets/Config/Item/Weapon
+  consumableConfigFolderPath: Assets/Config/Item/Consumable
+  materialConfigFolderPath: Assets/Config/Item/Material

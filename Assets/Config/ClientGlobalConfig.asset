@@ -1,0 +1,256 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f65ab2a1e7749cd4da340a6c76111521, type: 3}
+  m_Name: ClientGlobalConfig
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 8300000, guid: b6bfc3bf19b30a04189875a684dc613e, type: 3}
+    - {fileID: 8300000, guid: 39457fecfedf3684a830ddd05159e4e5, type: 3}
+    - {fileID: 8300000, guid: 55bd8455245ad174d8097ac1c7820a62, type: 3}
+    - {fileID: 8300000, guid: 183a3ce4fb694634b9132e1d65526d34, type: 3}
+    - {fileID: 8300000, guid: 03b0146d1a121d24d8b4091d34ca3a45, type: 3}
+    - {fileID: 8300000, guid: 174baf0ab41fe89438a5ee511c083019, type: 3}
+    - {fileID: 8300000, guid: 3d497d95e42f5ee4fbabbf881f1bee58, type: 3}
+    - {fileID: 8300000, guid: 76e247c3fdc5d104badae8363bbdbd03, type: 3}
+    - {fileID: 8300000, guid: 9af6a32f226179340a90747566cae287, type: 3}
+    - {fileID: 8300000, guid: e899560bfbf37e44c9f83f798862413e, type: 3}
+    - {fileID: 8300000, guid: a4829ba267826f34e8d3a9aedb8a9282, type: 3}
+    - {fileID: 8300000, guid: f1717267054af7744ba825026c8bfddd, type: 3}
+    - {fileID: 8300000, guid: a7a61a7d15c06694687294b771f2a461, type: 3}
+    - {fileID: 8300000, guid: 8f7f93e02c174b74094a6a93c3c48d0c, type: 3}
+    - {fileID: 8300000, guid: f766207f49f27894fa0da5b074ae9c8c, type: 3}
+    - {fileID: 8300000, guid: 8de1681a8690a17478817cab6b8f29fa, type: 3}
+    - {fileID: 8300000, guid: f8373fc09c19576408cccc6b1592f0c3, type: 3}
+    - {fileID: 8300000, guid: 6c80ab178bc7b8e478d862c933fb9de3, type: 3}
+    - {fileID: 8300000, guid: 54f8e2e18adbc1c468372f7361eacd1f, type: 3}
+    - {fileID: 8300000, guid: 55ed573074f11a04281258769251bbf0, type: 3}
+    - {fileID: 8300000, guid: fd17b05612a993d4cb8b8fc8f59bcaff, type: 3}
+    - {fileID: 8300000, guid: a5979c5f207bd2e45a81c2686baf0f99, type: 3}
+    - {fileID: 8300000, guid: f81351da136d1974db28393db44bd3da, type: 3}
+    - {fileID: 8300000, guid: 2f2b05df65ae24746a7db9db57d5807a, type: 3}
+    - {fileID: 8300000, guid: 28de9ec68ad42174ebc523ce5845b0b4, type: 3}
+    - {fileID: 8300000, guid: cffd67adbbb04e14e9d575272cea1a51, type: 3}
+    - {fileID: 8300000, guid: aee2dd02b03fdcd47a2e3a8ffd5090f2, type: 3}
+    - {fileID: 8300000, guid: ea984900925d2664da809e114c30c066, type: 3}
+    - {fileID: 8300000, guid: ec7d45fc49c155f4198cb19794977178, type: 3}
+    - {fileID: 8300000, guid: 3322a79653b497e44b348ee816459dd2, type: 3}
+    - {fileID: 8300000, guid: a72b1fe5a25bbcc468f7069978ff8c94, type: 3}
+    - {fileID: 8300000, guid: a3c8d55279a6cf449b3eb077a757f25b, type: 3}
+    - {fileID: 8300000, guid: 6cd936275e12998438a2c06685945b56, type: 3}
+    - {fileID: 8300000, guid: 227317be0d907374cabaee121f711777, type: 3}
+    - {fileID: 8300000, guid: c6eacd2f3ca14584a8adf49aef1e14f1, type: 3}
+    - {fileID: 8300000, guid: adcfa091ff6c5a94fb1d7f3efc6a2974, type: 3}
+    - {fileID: 8300000, guid: 8a638f1f280f224469cdff09d1b49722, type: 3}
+    - {fileID: 8300000, guid: daae9b7ce9bda9d41ab524f1196ebde8, type: 3}
+    - {fileID: 8300000, guid: b7ee36cb0eee1a841aace268669db3cf, type: 3}
+    - {fileID: 8300000, guid: 943745bee87701243a6e49af255b30a6, type: 3}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: monsterFootStepAudioList
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[UnityEngine.AudioClip[], UnityEngine.AudioModule]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 4
+    - Name: 
+      Entry: 7
+      Data: 1|UnityEngine.AudioClip[], UnityEngine.AudioModule
+    - Name: 
+      Entry: 12
+      Data: 10
+    - Name: 
+      Entry: 10
+      Data: 0
+    - Name: 
+      Entry: 10
+      Data: 1
+    - Name: 
+      Entry: 10
+      Data: 2
+    - Name: 
+      Entry: 10
+      Data: 3
+    - Name: 
+      Entry: 10
+      Data: 4
+    - Name: 
+      Entry: 10
+      Data: 5
+    - Name: 
+      Entry: 10
+      Data: 6
+    - Name: 
+      Entry: 10
+      Data: 7
+    - Name: 
+      Entry: 10
+      Data: 8
+    - Name: 
+      Entry: 10
+      Data: 9
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 2|UnityEngine.AudioClip[], UnityEngine.AudioModule
+    - Name: 
+      Entry: 12
+      Data: 10
+    - Name: 
+      Entry: 10
+      Data: 10
+    - Name: 
+      Entry: 10
+      Data: 11
+    - Name: 
+      Entry: 10
+      Data: 12
+    - Name: 
+      Entry: 10
+      Data: 13
+    - Name: 
+      Entry: 10
+      Data: 14
+    - Name: 
+      Entry: 10
+      Data: 15
+    - Name: 
+      Entry: 10
+      Data: 16
+    - Name: 
+      Entry: 10
+      Data: 17
+    - Name: 
+      Entry: 10
+      Data: 18
+    - Name: 
+      Entry: 10
+      Data: 19
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 3|UnityEngine.AudioClip[], UnityEngine.AudioModule
+    - Name: 
+      Entry: 12
+      Data: 10
+    - Name: 
+      Entry: 10
+      Data: 20
+    - Name: 
+      Entry: 10
+      Data: 21
+    - Name: 
+      Entry: 10
+      Data: 22
+    - Name: 
+      Entry: 10
+      Data: 23
+    - Name: 
+      Entry: 10
+      Data: 24
+    - Name: 
+      Entry: 10
+      Data: 25
+    - Name: 
+      Entry: 10
+      Data: 26
+    - Name: 
+      Entry: 10
+      Data: 27
+    - Name: 
+      Entry: 10
+      Data: 28
+    - Name: 
+      Entry: 10
+      Data: 29
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 4|UnityEngine.AudioClip[], UnityEngine.AudioModule
+    - Name: 
+      Entry: 12
+      Data: 10
+    - Name: 
+      Entry: 10
+      Data: 30
+    - Name: 
+      Entry: 10
+      Data: 31
+    - Name: 
+      Entry: 10
+      Data: 32
+    - Name: 
+      Entry: 10
+      Data: 33
+    - Name: 
+      Entry: 10
+      Data: 34
+    - Name: 
+      Entry: 10
+      Data: 35
+    - Name: 
+      Entry: 10
+      Data: 36
+    - Name: 
+      Entry: 10
+      Data: 37
+    - Name: 
+      Entry: 10
+      Data: 38
+    - Name: 
+      Entry: 10
+      Data: 39
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  playerFootStepAudios:
+  - {fileID: 8300000, guid: 75dc068412e381649a373b9956c186aa, type: 3}
+  - {fileID: 8300000, guid: 33c3651b23df8ed46855ec26cb3858c3, type: 3}
+  - {fileID: 8300000, guid: bffb87c645731634d8bc90b9edeac3c3, type: 3}
+  - {fileID: 8300000, guid: fa74d3c24d4b1e24b92297a78b6784e6, type: 3}
+  - {fileID: 8300000, guid: a041f01b25a56be4d900041031cd184a, type: 3}
+  - {fileID: 8300000, guid: 21014bdcf1ec1d34e9265a3c31fd3db8, type: 3}
+  - {fileID: 8300000, guid: 12c9cce4a7e97374a9da8847724a043a, type: 3}
+  - {fileID: 8300000, guid: 70e7973a254af8849a10a743a17882bf, type: 3}
+  - {fileID: 8300000, guid: b789add20a75d3c4f80bb1083bd00d85, type: 3}
+  - {fileID: 8300000, guid: 449630783da9b7747b6a05390c1753a0, type: 3}
+  playerMaxHp: 100

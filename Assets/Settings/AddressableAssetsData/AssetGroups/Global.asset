@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Global
+  m_EditorClassIdentifier: 
+  m_GroupName: Global
+  m_Data:
+    m_SerializedData: []
+  m_GUID: d97ba7083e10be3499ddad773a27eb38
+  m_SerializeEntries:
+  - m_GUID: 64ef72e1c53dec94fb0abad088df30ec
+    m_Address: ClientGlobal
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6833f26f279aca47b6bbd688b940391
+    m_Address: NetworkManager
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30797eab881e6d143bcc8f38ef8fdb86
+    m_Address: GlobalLocalizationConfig
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc44c765651952d4a8d85d604b947340
+    m_Address: UI_MessagePopupWindow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5bc0230b9c0af74a92e7308e26e6073
+    m_Address: LoginScene
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: f4bd083a73a9f6f45b640b0f4feb3c7d, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: de91810709d07dc4897fdf80c389deba, type: 2}
+    - {fileID: 11400000, guid: 650b9e33cb270b04692b34c2e3e90869, type: 2}
