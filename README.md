@@ -1,10 +1,18 @@
-# MMONetcode — Unity 多人在线 RPG（MMO）客户端
+# MMONetcode — Unity 多人在线 ARPG 个人项目
 
-基于 **Unity + Netcode for GameObjects + HybridCLR** 的多人在线 RPG 项目，包含完整的客户端架构、网络同步、AOI 视野管理、战斗系统、任务/背包/对话系统，以及 Addressable + HybridCLR 热更新方案与 MongoDB 服务端数据持久化。
+基于 **Unity + Netcode for GameObjects + HybridCLR** 的多人在线 ARPG 个人项目，包含客户端与服务端：程序集分层、网络同步、AOI 视野管理、战斗与状态机、任务/背包/对话系统、Addressables + HybridCLR 热更新与 MongoDB 持久化。
 
-> 本项目由个人独立开发，用于学习与作品展示。
+> 本项目为个人项目：在课程项目基础上、基于 JKFrame 开源框架重构与补全。项目来源、开发时间线与可运行范围见下方「项目来源与开发说明」。
 
 ---
+
+## 项目来源与开发说明
+
+- 项目最初为课程项目，使用 JKFrame 开源框架；不是从零原创全部底层框架。
+- 2024.02–2025.01：课程项目阶段的本地 Git 提交记录（最早提交 2024-02-15）。
+- 2025.06–2025.11：在课程项目基础上进行个人重构与补全，主要包括程序集分层、网络消息层、服务端 AOI、战斗与状态机、MongoDB 持久化、热更新等。
+- 2026.09：整理并上传本公开仓库；公开仓库只有一个初始化提交，不包含此前逐日 commit 历史。
+- 公开仓库不包含第三方美术素材与商业插件，不能一键运行；本地完整工程可运行。演示视频暂未公开。
 
 ## 技术栈
 
@@ -14,7 +22,7 @@
 | 网络同步 | Unity **Netcode for GameObjects**（C/S 架构、NetworkVariable、RPC、自定义消息、断线重连） |
 | 热更新 | **HybridCLR**（代码热更）+ **Addressable**（资源热更）+ AssetBundle |
 | 服务端持久化 | **MongoDB**（玩家数据存取） |
-| 架构 | 程序集分离（AOT / HotUpdate / Common / Server）、状态机、单例、观察者、工厂、对象池、依赖注入 |
+| 架构 | 程序集分离（AOT / HotUpdate / Common / Server / ProjectEditor）、状态机、单例、事件中心、对象池、配置驱动 |
 | UI | UGUI + 事件中心 + 对象池列表复用 |
 | 其他 | Odin Inspector、DOTween、LitJson |
 
@@ -38,7 +46,6 @@ Assets/
 
 **程序集划分**：`Aot` / `Common` / `HotUpdate` / `Server` / `ProjectEditor` —— 业务逻辑集中在 `HotUpdate`，改逻辑只需重新编译该程序集，热更体积小，同时避免 AOT 与热更代码互相引用导致的裁剪问题。
 
-**代码规模**：`Assets/Scripts` 下 157 个 C# 文件、约 **8000 行**手写业务代码。
 
 ## 核心功能
 
@@ -72,7 +79,7 @@ Assets/
 | `Assets/Plugins/` 中的商业插件 | Odin Inspector 等为付费插件，仅保留引用不重新分发 |
 | `Library/`、`HybridCLRData/`、`Builds/`、`Client/`、`ServerData/` | Unity 生成目录与打包产物，可由工程重新生成 |
 
-因此，**本仓库用于展示代码与架构，不是可一键运行的完整工程**。如需查看运行效果，请看演示视频：*（待补充）*
+因此，**公开仓库用于展示代码与架构，不能一键运行；本地完整工程可运行，演示视频暂未公开**。
 
 如需完整工程，请通过邮件联系我。
 
